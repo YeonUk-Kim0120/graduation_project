@@ -1,0 +1,593 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BD78774E2D9FC23200354672 /* ARKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BD78774D2D9FC23200354672 /* ARKit.framework */; };
+		BD7877502D9FC23F00354672 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BD78774F2D9FC23F00354672 /* AVFoundation.framework */; };
+		BD7877522D9FC24E00354672 /* RealityKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BD7877512D9FC24E00354672 /* RealityKit.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		BD78772F2D9F858C00354672 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BD7877102D9F858B00354672 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BD7877172D9F858B00354672;
+			remoteInfo = LiDAR3DRecon;
+		};
+		BD7877392D9F858C00354672 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BD7877102D9F858B00354672 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BD7877172D9F858B00354672;
+			remoteInfo = LiDAR3DRecon;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		BD7877182D9F858B00354672 /* LiDAR3DRecon.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LiDAR3DRecon.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BD78772E2D9F858C00354672 /* LiDAR3DReconTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LiDAR3DReconTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BD7877382D9F858C00354672 /* LiDAR3DReconUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LiDAR3DReconUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BD78774D2D9FC23200354672 /* ARKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ARKit.framework; path = System/Library/Frameworks/ARKit.framework; sourceTree = SDKROOT; };
+		BD78774F2D9FC23F00354672 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		BD7877512D9FC24E00354672 /* RealityKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = RealityKit.framework; path = System/Library/Frameworks/RealityKit.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		BD7877402D9F858C00354672 /* Exceptions for "LiDAR3DRecon" folder in "LiDAR3DRecon" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = BD7877172D9F858B00354672 /* LiDAR3DRecon */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		BD78771A2D9F858B00354672 /* LiDAR3DRecon */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				BD7877402D9F858C00354672 /* Exceptions for "LiDAR3DRecon" folder in "LiDAR3DRecon" target */,
+			);
+			path = LiDAR3DRecon;
+			sourceTree = "<group>";
+		};
+		BD7877312D9F858C00354672 /* LiDAR3DReconTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LiDAR3DReconTests;
+			sourceTree = "<group>";
+		};
+		BD78773B2D9F858C00354672 /* LiDAR3DReconUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LiDAR3DReconUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BD7877152D9F858B00354672 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BD7877522D9FC24E00354672 /* RealityKit.framework in Frameworks */,
+				BD7877502D9FC23F00354672 /* AVFoundation.framework in Frameworks */,
+				BD78774E2D9FC23200354672 /* ARKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BD78772B2D9F858C00354672 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BD7877352D9F858C00354672 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BD78770F2D9F858B00354672 = {
+			isa = PBXGroup;
+			children = (
+				BD78771A2D9F858B00354672 /* LiDAR3DRecon */,
+				BD7877312D9F858C00354672 /* LiDAR3DReconTests */,
+				BD78773B2D9F858C00354672 /* LiDAR3DReconUITests */,
+				BD78774C2D9FC23200354672 /* Frameworks */,
+				BD7877192D9F858B00354672 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BD7877192D9F858B00354672 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BD7877182D9F858B00354672 /* LiDAR3DRecon.app */,
+				BD78772E2D9F858C00354672 /* LiDAR3DReconTests.xctest */,
+				BD7877382D9F858C00354672 /* LiDAR3DReconUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BD78774C2D9FC23200354672 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				BD7877512D9FC24E00354672 /* RealityKit.framework */,
+				BD78774F2D9FC23F00354672 /* AVFoundation.framework */,
+				BD78774D2D9FC23200354672 /* ARKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BD7877172D9F858B00354672 /* LiDAR3DRecon */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BD7877412D9F858C00354672 /* Build configuration list for PBXNativeTarget "LiDAR3DRecon" */;
+			buildPhases = (
+				BD7877142D9F858B00354672 /* Sources */,
+				BD7877152D9F858B00354672 /* Frameworks */,
+				BD7877162D9F858B00354672 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				BD78771A2D9F858B00354672 /* LiDAR3DRecon */,
+			);
+			name = LiDAR3DRecon;
+			packageProductDependencies = (
+			);
+			productName = LiDAR3DRecon;
+			productReference = BD7877182D9F858B00354672 /* LiDAR3DRecon.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BD78772D2D9F858C00354672 /* LiDAR3DReconTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BD7877462D9F858C00354672 /* Build configuration list for PBXNativeTarget "LiDAR3DReconTests" */;
+			buildPhases = (
+				BD78772A2D9F858C00354672 /* Sources */,
+				BD78772B2D9F858C00354672 /* Frameworks */,
+				BD78772C2D9F858C00354672 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BD7877302D9F858C00354672 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				BD7877312D9F858C00354672 /* LiDAR3DReconTests */,
+			);
+			name = LiDAR3DReconTests;
+			packageProductDependencies = (
+			);
+			productName = LiDAR3DReconTests;
+			productReference = BD78772E2D9F858C00354672 /* LiDAR3DReconTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		BD7877372D9F858C00354672 /* LiDAR3DReconUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BD7877492D9F858C00354672 /* Build configuration list for PBXNativeTarget "LiDAR3DReconUITests" */;
+			buildPhases = (
+				BD7877342D9F858C00354672 /* Sources */,
+				BD7877352D9F858C00354672 /* Frameworks */,
+				BD7877362D9F858C00354672 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BD78773A2D9F858C00354672 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				BD78773B2D9F858C00354672 /* LiDAR3DReconUITests */,
+			);
+			name = LiDAR3DReconUITests;
+			packageProductDependencies = (
+			);
+			productName = LiDAR3DReconUITests;
+			productReference = BD7877382D9F858C00354672 /* LiDAR3DReconUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BD7877102D9F858B00354672 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					BD7877172D9F858B00354672 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					BD78772D2D9F858C00354672 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = BD7877172D9F858B00354672;
+					};
+					BD7877372D9F858C00354672 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = BD7877172D9F858B00354672;
+					};
+				};
+			};
+			buildConfigurationList = BD7877132D9F858B00354672 /* Build configuration list for PBXProject "LiDAR3DRecon" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BD78770F2D9F858B00354672;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = BD7877192D9F858B00354672 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BD7877172D9F858B00354672 /* LiDAR3DRecon */,
+				BD78772D2D9F858C00354672 /* LiDAR3DReconTests */,
+				BD7877372D9F858C00354672 /* LiDAR3DReconUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BD7877162D9F858B00354672 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BD78772C2D9F858C00354672 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BD7877362D9F858C00354672 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BD7877142D9F858B00354672 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BD78772A2D9F858C00354672 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BD7877342D9F858C00354672 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BD7877302D9F858C00354672 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BD7877172D9F858B00354672 /* LiDAR3DRecon */;
+			targetProxy = BD78772F2D9F858C00354672 /* PBXContainerItemProxy */;
+		};
+		BD78773A2D9F858C00354672 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BD7877172D9F858B00354672 /* LiDAR3DRecon */;
+			targetProxy = BD7877392D9F858C00354672 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		BD7877422D9F858C00354672 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QUJ8QG8TPG;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LiDAR3DRecon/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.HSIR-Project.LiDAR3DRecon";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BD7877432D9F858C00354672 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QUJ8QG8TPG;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LiDAR3DRecon/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.HSIR-Project.LiDAR3DRecon";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BD7877442D9F858C00354672 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BD7877452D9F858C00354672 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BD7877472D9F858C00354672 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.HSIR-Project.LiDAR3DReconTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LiDAR3DRecon.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LiDAR3DRecon";
+			};
+			name = Debug;
+		};
+		BD7877482D9F858C00354672 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.HSIR-Project.LiDAR3DReconTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LiDAR3DRecon.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LiDAR3DRecon";
+			};
+			name = Release;
+		};
+		BD78774A2D9F858C00354672 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.HSIR-Project.LiDAR3DReconUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = LiDAR3DRecon;
+			};
+			name = Debug;
+		};
+		BD78774B2D9F858C00354672 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.HSIR-Project.LiDAR3DReconUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = LiDAR3DRecon;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BD7877132D9F858B00354672 /* Build configuration list for PBXProject "LiDAR3DRecon" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BD7877442D9F858C00354672 /* Debug */,
+				BD7877452D9F858C00354672 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BD7877412D9F858C00354672 /* Build configuration list for PBXNativeTarget "LiDAR3DRecon" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BD7877422D9F858C00354672 /* Debug */,
+				BD7877432D9F858C00354672 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BD7877462D9F858C00354672 /* Build configuration list for PBXNativeTarget "LiDAR3DReconTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BD7877472D9F858C00354672 /* Debug */,
+				BD7877482D9F858C00354672 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BD7877492D9F858C00354672 /* Build configuration list for PBXNativeTarget "LiDAR3DReconUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BD78774A2D9F858C00354672 /* Debug */,
+				BD78774B2D9F858C00354672 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BD7877102D9F858B00354672 /* Project object */;
+}

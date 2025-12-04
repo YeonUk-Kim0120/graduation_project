@@ -1,0 +1,4 @@
+# fx', fy', cx', cy' from rotated intrinsics (row-major)
+0.0,-1452.8318,716.91614
+1452.8318,0.0,963.20087
+0.0,0.0,1.0

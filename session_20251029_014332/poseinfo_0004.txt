@@ -1,0 +1,4 @@
+# Pose Metadata
+Timestamp: 41327.792490625
+EulerAngles (rad): pitch=-0.7923537, yaw=0.88640076, roll=-1.5426743
+TrackingState: normal

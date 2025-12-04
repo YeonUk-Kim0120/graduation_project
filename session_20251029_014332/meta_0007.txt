@@ -1,0 +1,4 @@
+# Image resolution
+RGB: 1440x1920
+Depth: 192x256
+Depth unit: meter
